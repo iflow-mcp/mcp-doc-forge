@@ -1,5 +1,5 @@
 {
-  "name": "@cablate/mcp-doc-forge",
+  "name": "@iflow-mcp/mcp-doc-forge",
   "version": "0.0.8",
   "type": "module",
   "description": "MCP server that provides doc forge capabilities",
